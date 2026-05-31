@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AppCitasMedicas.Application/AppCitasMedicas.Application.csproj" />
+  <Project Path="AppCitasMedicas.Console/AppCitasMedicas.Console.csproj" />
+  <Project Path="AppCitasMedicas.Domain/AppCitasMedicas.Domain.csproj" />
+</Solution>

@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93612EDA-BE2B-EEC4-4E05-5E4175DD2C51}|AppCitasMedicas.Console\\AppCitasMedicas.Console.csproj|c:\\users\\stanley\\source\\repos\\appcitasmedicas\\appcitasmedicas.console\\menus\\menucitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93612EDA-BE2B-EEC4-4E05-5E4175DD2C51}|AppCitasMedicas.Console\\AppCitasMedicas.Console.csproj|solutionrelative:appcitasmedicas.console\\menus\\menucitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93612EDA-BE2B-EEC4-4E05-5E4175DD2C51}|AppCitasMedicas.Console\\AppCitasMedicas.Console.csproj|c:\\users\\stanley\\source\\repos\\appcitasmedicas\\appcitasmedicas.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93612EDA-BE2B-EEC4-4E05-5E4175DD2C51}|AppCitasMedicas.Console\\AppCitasMedicas.Console.csproj|solutionrelative:appcitasmedicas.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93612EDA-BE2B-EEC4-4E05-5E4175DD2C51}|AppCitasMedicas.Console\\AppCitasMedicas.Console.csproj|c:\\users\\stanley\\source\\repos\\appcitasmedicas\\appcitasmedicas.console\\repositories\\citarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93612EDA-BE2B-EEC4-4E05-5E4175DD2C51}|AppCitasMedicas.Console\\AppCitasMedicas.Console.csproj|solutionrelative:appcitasmedicas.console\\repositories\\citarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18D7794C-8FB7-78C0-096D-07181A24FB28}|AppCitasMedicas.Domain\\AppCitasMedicas.Domain.csproj|c:\\users\\stanley\\source\\repos\\appcitasmedicas\\appcitasmedicas.domain\\interfaces\\icitarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18D7794C-8FB7-78C0-096D-07181A24FB28}|AppCitasMedicas.Domain\\AppCitasMedicas.Domain.csproj|solutionrelative:appcitasmedicas.domain\\interfaces\\icitarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFA16C8-7B23-C80C-4489-55644E644958}|AppCitasMedicas.Application\\AppCitasMedicas.Application.csproj|c:\\users\\stanley\\source\\repos\\appcitasmedicas\\appcitasmedicas.application\\services\\notificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAFA16C8-7B23-C80C-4489-55644E644958}|AppCitasMedicas.Application\\AppCitasMedicas.Application.csproj|solutionrelative:appcitasmedicas.application\\services\\notificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18D7794C-8FB7-78C0-096D-07181A24FB28}|AppCitasMedicas.Domain\\AppCitasMedicas.Domain.csproj|c:\\users\\stanley\\source\\repos\\appcitasmedicas\\appcitasmedicas.domain\\interfaces\\inotificador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18D7794C-8FB7-78C0-096D-07181A24FB28}|AppCitasMedicas.Domain\\AppCitasMedicas.Domain.csproj|solutionrelative:appcitasmedicas.domain\\interfaces\\inotificador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18D7794C-8FB7-78C0-096D-07181A24FB28}|AppCitasMedicas.Domain\\AppCitasMedicas.Domain.csproj|c:\\users\\stanley\\source\\repos\\appcitasmedicas\\appcitasmedicas.domain\\shared\\validador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18D7794C-8FB7-78C0-096D-07181A24FB28}|AppCitasMedicas.Domain\\AppCitasMedicas.Domain.csproj|solutionrelative:appcitasmedicas.domain\\shared\\validador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFA16C8-7B23-C80C-4489-55644E644958}|AppCitasMedicas.Application\\AppCitasMedicas.Application.csproj|c:\\users\\stanley\\source\\repos\\appcitasmedicas\\appcitasmedicas.application\\services\\citaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAFA16C8-7B23-C80C-4489-55644E644958}|AppCitasMedicas.Application\\AppCitasMedicas.Application.csproj|solutionrelative:appcitasmedicas.application\\services\\citaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuCitas.cs",
+              "DocumentMoniker": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Console\\Menus\\MenuCitas.cs",
+              "RelativeDocumentMoniker": "AppCitasMedicas.Console\\Menus\\MenuCitas.cs",
+              "ToolTip": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Console\\Menus\\MenuCitas.cs",
+              "RelativeToolTip": "AppCitasMedicas.Console\\Menus\\MenuCitas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:45:01.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Console\\Program.cs",
+              "RelativeDocumentMoniker": "AppCitasMedicas.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Console\\Program.cs",
+              "RelativeToolTip": "AppCitasMedicas.Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:44:51.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CitaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Console\\Repositories\\CitaRepository.cs",
+              "RelativeDocumentMoniker": "AppCitasMedicas.Console\\Repositories\\CitaRepository.cs",
+              "ToolTip": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Console\\Repositories\\CitaRepository.cs",
+              "RelativeToolTip": "AppCitasMedicas.Console\\Repositories\\CitaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:44:47.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotificacionService.cs",
+              "DocumentMoniker": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Application\\Services\\NotificacionService.cs",
+              "RelativeDocumentMoniker": "AppCitasMedicas.Application\\Services\\NotificacionService.cs",
+              "ToolTip": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Application\\Services\\NotificacionService.cs",
+              "RelativeToolTip": "AppCitasMedicas.Application\\Services\\NotificacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:44:18.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICitaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Domain\\Interfaces\\ICitaRepository.cs",
+              "RelativeDocumentMoniker": "AppCitasMedicas.Domain\\Interfaces\\ICitaRepository.cs",
+              "ToolTip": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Domain\\Interfaces\\ICitaRepository.cs",
+              "RelativeToolTip": "AppCitasMedicas.Domain\\Interfaces\\ICitaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:43:59.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "INotificador.cs",
+              "DocumentMoniker": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Domain\\Interfaces\\INotificador.cs",
+              "RelativeDocumentMoniker": "AppCitasMedicas.Domain\\Interfaces\\INotificador.cs",
+              "ToolTip": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Domain\\Interfaces\\INotificador.cs",
+              "RelativeToolTip": "AppCitasMedicas.Domain\\Interfaces\\INotificador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:43:54.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Validador.cs",
+              "DocumentMoniker": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Domain\\Shared\\Validador.cs",
+              "RelativeDocumentMoniker": "AppCitasMedicas.Domain\\Shared\\Validador.cs",
+              "ToolTip": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Domain\\Shared\\Validador.cs",
+              "RelativeToolTip": "AppCitasMedicas.Domain\\Shared\\Validador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:43:42.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CitaService.cs",
+              "DocumentMoniker": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Application\\Services\\CitaService.cs",
+              "RelativeDocumentMoniker": "AppCitasMedicas.Application\\Services\\CitaService.cs",
+              "ToolTip": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Application\\Services\\CitaService.cs",
+              "RelativeToolTip": "AppCitasMedicas.Application\\Services\\CitaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:42:26.38Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\bin\Debug\net8.0\AppCitasMedicas.Application.deps.json
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\bin\Debug\net8.0\AppCitasMedicas.Application.dll
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\bin\Debug\net8.0\AppCitasMedicas.Application.pdb
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\bin\Debug\net8.0\AppCitasMedicas.Domain.dll
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\bin\Debug\net8.0\AppCitasMedicas.Domain.pdb
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\AppCitasMedicas.Application.csproj.AssemblyReference.cache
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\AppCitasMedicas.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\AppCitasMedicas.Application.AssemblyInfoInputs.cache
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\AppCitasMedicas.Application.AssemblyInfo.cs
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\AppCitasMedicas.Application.csproj.CoreCompileInputs.cache
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\AppCitas.09603AB7.Up2Date
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\AppCitasMedicas.Application.dll
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\refint\AppCitasMedicas.Application.dll
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\AppCitasMedicas.Application.pdb
+C:\Users\Stanley\source\repos\AppCitasMedicas\AppCitasMedicas.Application\obj\Debug\net8.0\ref\AppCitasMedicas.Application.dll

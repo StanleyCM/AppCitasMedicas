@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "AppCitasMedicas.Application": {
+      "commandName": "Project"
+    },
+    "Perfil 1": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Users\\Stanley\\source\\repos\\AppCitasMedicas\\AppCitasMedicas.Console\\Program.cs"
+    }
+  }
+}
